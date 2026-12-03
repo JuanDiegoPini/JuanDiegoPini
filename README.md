@@ -66,6 +66,19 @@ I enjoy transforming ideas into functional prototypes, exploring new technologie
 
 ## Featured Projects
 
+### La Casa de los Agentes IA
+
+Four characters interact and vote in a browser-based social simulation. The Python backend combines Gemini and DeepSeek with BM25 retrieval, MCP tools, and a local Q-learning policy.
+
+[View Repository](https://github.com/JuanDiegoPini/la-casa-de-los-agentes-ia)
+
+### StudyFlow
+
+Study planner for subjects, assignments, goals, and study sessions. Built with Python Lambda functions, API Gateway, DynamoDB, and Cognito. Infrastructure defined in Terraform.
+
+[View Repository](https://github.com/JuanDiegoPini/studyflow)
+
+
 ### AI Recon Agent
 AI-powered OSINT and network reconnaissance agent for authorized cybersecurity laboratories.
 
